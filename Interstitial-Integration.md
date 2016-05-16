@@ -1,11 +1,19 @@
 # Interstitial Integration for Android
 
-Sample code:
+获取Interstitial样式广告步骤：
 
-		//init InterstitialAdManager
-		//parameter：Context , posid
-		InterstitialAdManager interstitialAdManager＝new InterstitialAdManager(Context, posid)
-		//set this callback interface if you need callback。
+		1：创建InterstitialAdManager对象；
+        2：load and show interstitial Ad；
+
+
+1：创建InterstitialAdManager对象；
+			
+		if(interstitialAdManager == null) {
+			interstitialAdManager = new InterstitialAdManager(this, posid);
+		}
+
+2：load and show interstitial ad
+
 		interstitialAdManager.setInterstitialCallBack(new InterstitialAdCallBack() {
 					@Override
 					public void onAdLoadFailed(int errorCode) {
@@ -31,13 +39,9 @@ Sample code:
 						//click close button that ad destory
 					}
 				});
-    ```
-	start load InterstitialAd 
-
-	```
+   
 	interstitialAdManager.loadAd();
-	```
-	display InterstitialAd 
+	
 
 
 
