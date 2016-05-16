@@ -1,5 +1,5 @@
 ### [[Getting Started]]
-### Integrating the TIAMMA SDK
+### Integrating the PEGASI SDK
 
   - [[Integrating Native Ads|Native Integration]]
   - [[Integrating Banner Ads|Banner Integration]]
