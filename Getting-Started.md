@@ -20,7 +20,7 @@ Android 2.3.1(API Version 9) and up
 Copy .arr file to libs of project,add code to Gradle script.
 Open your project's build.gradle file and add the below lines :
 ####1.PEGASI SDK World Base Version
-```
+```gradle
 repositories {
 flatDir {
       dirs 'libs'
@@ -33,7 +33,7 @@ dependencies {
 ```
 ####2.PEGASI SDK World Ext Version
 
-```
+```gradle
 repositories {
 flatDir {
       dirs 'libs'
@@ -55,7 +55,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 
 ######Declare the following permissions:
 
-```
+```xml
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
