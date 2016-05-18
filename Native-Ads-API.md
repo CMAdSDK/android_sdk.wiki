@@ -1,19 +1,17 @@
 ####SDK Base Version API
 
-### com.cmcm.adsdk.nativead.NativeAdManagerMini
-
+- com.cmcm.adsdk.nativead.NativeAdManager
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
-<tr><td>NativeAdManagerMini(Context context, String posid)</td><td>NativaAdManagerMini construct function</td></tr>
+<tr><td>NativeAdManager(Context context, String posid)</td><td>NativaAdManager construct function</td></tr>
 <tr><td>setNativeAdListener(INativeAdLoaderListener listener)</td><td>set callback interface</td></tr>
 <tr><td>loadAd( )</td><td>concurrent load ads</td></tr>
 <tr><td>preloadAd( )</td><td>sequence load ads</td></tr>
 <tr><td>getAd( )</td><td>get ads</td></tr>
 </tbody>
 </table>
-
-### com.cmcm.baseapi.ads.INativeAd
+- com.cmcm.baseapi.ads.INativeAd
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
@@ -32,21 +30,21 @@
 </tbody>
 </table>
 
+
 ####SDK Ext Version API
 
-### com.cmcm.adsdk.nativead.NativeAdManagerEx
+- com.cmcm.adsdk.nativead.NativeAdManager
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
-<tr><td>NativeAdManagerEx(Context context, String posid)</td><td>NativaAdManagerEx construct function</td></tr>
+<tr><td>NativeAdManager(Context context, String posid)</td><td>NativaAdManager construct function</td></tr>
 <tr><td>setNativeAdListener(INativeAdLoaderListener listener)</td><td>set callback interface</td></tr>
 <tr><td>loadAd( )</td><td>concurrent load ads</td></tr>
 <tr><td>preloadAd( )</td><td>sequence load ads</td></tr>
 <tr><td>getAd( )</td><td>get ads</td></tr>
 </tbody>
 </table>
-
-### com.cmcm.baseapi.ads.INativeAd
+- com.cmcm.baseapi.ads.INativeAd
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
