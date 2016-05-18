@@ -1,5 +1,4 @@
-# Error Code
-
+- Error Code
 <table>
 <tbody>
 <tr><td>ErrorCode</td><td>Cause</td><td>Solution</td></tr>
