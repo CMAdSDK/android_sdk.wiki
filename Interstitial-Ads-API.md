@@ -1,4 +1,4 @@
-- com.cmcm.adsdk.interstitial.InterstitialAdManager
+- **com.cmcm.adsdk.interstitial.InterstitialAdManager**
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Description**</td></tr>
@@ -8,7 +8,7 @@
 <tr><td>setInterstialOverClickEnable(boolean enable)</td><td>set whether the shaded are response or not when cliked (no response in default)</td></tr>
 </tbody>
 </table>
-- com.cmcm.adsdk.interstitial.InterstitialAdCallBack
+- **com.cmcm.adsdk.interstitial.InterstitialAdCallBack**
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Description**</td></tr>
