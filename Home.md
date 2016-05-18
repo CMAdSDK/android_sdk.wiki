@@ -14,4 +14,4 @@
 
 ### PEGASI SDK Error Code
 
-  - [[PEGASI Error Code|PEGASI Error Code]]
+  - [[Error Code|Error Code]]
