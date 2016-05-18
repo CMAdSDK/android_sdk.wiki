@@ -1,6 +1,6 @@
 ####SDK Base Version API
 
-_**- com.cmcm.adsdk.nativead.NativeAdManagerMini**_
+- com.cmcm.adsdk.nativead.NativeAdManagerMini
 
 <table>
 <tbody>
@@ -13,7 +13,7 @@ _**- com.cmcm.adsdk.nativead.NativeAdManagerMini**_
 </tbody>
 </table>
 
-_**- com.cmcm.baseapi.ads.INativeAd**_
+- com.cmcm.baseapi.ads.INativeAd
 
 <table>
 <tbody>
@@ -35,7 +35,7 @@ _**- com.cmcm.baseapi.ads.INativeAd**_
 
 ####SDK Ext Version API
 
-_**- com.cmcm.adsdk.nativead.NativeAdManagerEx**_
+- com.cmcm.adsdk.nativead.NativeAdManagerEx
 
 <table>
 <tbody>
@@ -48,7 +48,7 @@ _**- com.cmcm.adsdk.nativead.NativeAdManagerEx**_
 </tbody>
 </table>
 
-_**- com.cmcm.baseapi.ads.INativeAd**_
+- com.cmcm.baseapi.ads.INativeAd
 
 <table>
 <tbody>
