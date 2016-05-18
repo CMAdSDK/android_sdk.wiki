@@ -1,5 +1,7 @@
 ####SDK Base Version API
-- com.cmcm.adsdk.nativead.NativeAdManagerMini
+
+_**- com.cmcm.adsdk.nativead.NativeAdManagerMini**_
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
@@ -10,7 +12,9 @@
 <tr><td>getAd( )</td><td>get ads</td></tr>
 </tbody>
 </table>
-- com.cmcm.baseapi.ads.INativeAd
+
+_**- com.cmcm.baseapi.ads.INativeAd**_
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
@@ -30,7 +34,9 @@
 </table>
 
 ####SDK Ext Version API
-- com.cmcm.adsdk.nativead.NativeAdManagerEx
+
+_**- com.cmcm.adsdk.nativead.NativeAdManagerEx**_
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
@@ -41,7 +47,9 @@
 <tr><td>getAd( )</td><td>get ads</td></tr>
 </tbody>
 </table>
-- com.cmcm.baseapi.ads.INativeAd
+
+_**- com.cmcm.baseapi.ads.INativeAd**_
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
