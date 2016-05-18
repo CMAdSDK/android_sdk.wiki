@@ -4,6 +4,7 @@ Here are the basic integration steps:
 
 1.Obtain the PEGASI SDK source from github([Download PEGASI SDK](https://github.com/CMAdSDK/android_sdk))  
 2.Add our SDK(and dependencies) to your project.
+
 3.Create ad units in your app.
 
 ##simple introduction
