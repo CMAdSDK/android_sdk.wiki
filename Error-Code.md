@@ -1,7 +1,7 @@
 
 ####Error Code
 
-- 1
+- Error Code and the solutions
 <table>
 <tbody>
 <tr><td>**ErrorCode**</td><td>**Cause**</td><td>**Solution**</td></tr>
