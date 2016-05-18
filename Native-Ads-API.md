@@ -1,7 +1,8 @@
 ####SDK Base Version API
 
 - com.cmcm.adsdk.nativead.NativeAdManagerMini
-<br>
+    
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
