@@ -32,7 +32,7 @@ dependencies {
 ####2.PEGASI SDK World Ext Version
 
 ```
-==repositories {
+repositories {
 flatDir {
       dirs 'libs'
     }
@@ -44,7 +44,7 @@ dependencies {
 	compile(name: 'play-services-ads-7.8.0', ext: 'aar')
 	compile(name: 'play-services-analytics-7.8.0', ext: 'aar')
 	compile(name: 'play-services-base-7.8.0', ext: 'aar')
-}==
+}
 ```
 
 ##Updating your Android Manifest
