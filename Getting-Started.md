@@ -4,7 +4,6 @@ Here are the basic integration steps:
 
 1.Obtain the PEGASI SDK source from github([Download PEGASI SDK](https://github.com/CMAdSDK/android_sdk))  
 2.Add our SDK(and dependencies) to your project.
-
 3.Create ad units in your app.
 
 ##simple introduction
@@ -33,7 +32,7 @@ dependencies {
 ####2.PEGASI SDK World Ext Version
 
 ```
-repositories {
+==repositories {
 flatDir {
       dirs 'libs'
     }
@@ -45,7 +44,7 @@ dependencies {
 	compile(name: 'play-services-ads-7.8.0', ext: 'aar')
 	compile(name: 'play-services-analytics-7.8.0', ext: 'aar')
 	compile(name: 'play-services-base-7.8.0', ext: 'aar')
-}
+}==
 ```
 
 ##Updating your Android Manifest
@@ -65,7 +64,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 
 ####2.PEGASI SDK World Ext Version
 
-######2.1、Declare the following permissions:
+#####2.1、Declare the following permissions:
 ```
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
@@ -76,7 +75,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
 
-######2.2、Configure other information:
+#####2.2、Configure other information:
 if you integrated Mopub , Please declare the following activities:
 
 ```
@@ -103,4 +102,5 @@ Add this tag to your <application> to use Google Play Services:
 
 ##Displaying Ads
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on [the Native Ad](https://github.com/CMAdSDK/android_sdk/wiki/Native-Integration) , [the Banner Ad](https://github.com/CMAdSDK/android_sdk/wiki/Banner-Integration) or [Interstitial Ad](https://github.com/CMAdSDK/android_sdk/wiki/Interstitial-Integration) pages.
+
 
