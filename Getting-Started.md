@@ -67,7 +67,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 ####2.PEGASI SDK World Ext Version
 
 #####2.1、Declare the following permissions:
-```
+```xml
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
