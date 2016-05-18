@@ -4,9 +4,9 @@ Methodology | Method Introduction
 ------- | -------
 setPosid(String posid) | Set ad position id
 setAdSize(CMBannerSize size) |Set banner size
-setAdListener(CMBannerAdListener listener) | Set banner callback interface
+setAdListener(CMBannerAdListener listener) | Set banner callback interface                   
 loadAd() | downloading ad
-prepare() | after the success of the load needs to display ads invoke this method
+prepare() | after the success of the load needs to display ads invoke this method             
 
 ###  com.cmcm.adsdk.banner.CMBannerAdSize
 
