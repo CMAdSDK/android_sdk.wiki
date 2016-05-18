@@ -189,8 +189,16 @@ Init native ad data for layout,see ***OrionNativeAdview.java*** from [CMAdSDK-ba
         // step2: register view for ad
         mNativeAd.registerViewForInteraction(mNativeAdView);
 ```
-_**Note:**_ you have to bind(registerView) the ad with the mAdView,this step is necessary，if don't , click of the ad will not effective.**notice:**unregisterView should be used when the ad no need to show.
-
+_**Note:**_ you have to bind(registerView) the ad with the mAdView,this step is necessary，if don't , click of the ad will not effective.
+```java
+ // step2: register view for ad
+ mNativeAd.registerViewForInteraction(mNativeAdView);
+```
+**notice:**unregisterView should be used when the ad no need to show.
+```java
+ // step2: register view for ad
+ mNativeAd.unregisterView();
+```
 ####3.2  SDK Ext Version
 The layout for Native Ad as same with SDK Base Version , you can see ***native_ad_layout.xml*** from [CMAdSDK-Ext-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_ext_world/CMAdSdkDemo) for a full example.
 ***Importance Note:*** If integrated the Admob ,you will provide two other layout for  the Admob Ads .you can see ***admob_native_ad_layout_install.xml*** and ***admob_native_ad_layout_context.xml*** from [CMAdSDK-Ext-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_ext_world/CMAdSdkDemo) for a full example.
