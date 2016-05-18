@@ -1,5 +1,5 @@
 ####SDK Base Version API
-
+The API for SDK Base Version :
 - com.cmcm.adsdk.nativead.NativeAdManagerMini
 <br/>
 <table>
@@ -33,7 +33,7 @@
 
 
 ####SDK Ext Version API
-
+The API for SDK Ext Version :
 - com.cmcm.adsdk.nativead.NativeAdManagerEx
 <table>
 <tbody>
