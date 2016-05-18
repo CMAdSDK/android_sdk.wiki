@@ -2,8 +2,8 @@
 
 <table>
 <tbody>
-<tr><td>**A**</td><td>**B**</td><td>**C**</td></tr>
-<tr><td>10001</td><td>10001</td><td>10001</td></tr>
+<tr><td>ErrorCode</td><td>REASON</td><td>SOLUTION</td></tr>
+<tr><td>10001</td><td>Failed to load the configuration file</td><td>Confirm wether configed the file in the Advertising platform</td></tr>
 <tr><td>10002</td><td>10001</td><td>10001</td></tr>
 <tr><td>10003</td><td>10001</td><td>10001</td></tr>
 <tr><td>10004</td><td>10001</td><td>10001</td></tr>
