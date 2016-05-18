@@ -1,27 +1,18 @@
-# Banner Integration for Android
-Banner ads usually appear at the top or bottom of your app’s screen. Adding one to your app takes just a few lines of code.
+# Interstitial Integration for Android
+Interstitial ads provide full-screen experiences, commonly incorporating rich media to offer a higher level of interactivity compared to banner ads. Interstitials are typically shown during natural transitions in your app, e.g. after completing a game level, or while waiting for a new view to load. You can use the InterstitialAdManager object and its associated listeners to fetch and display interstitial ads in your app.
 # Prerequisites
 Before integrating banner ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
-#Sample code And obtain Banner Ads Steps
-
+#Sample code And obtain Interstitial Ads Steps
 **obtain sample code:**
-
 For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+**obtain Interstitial Ads Steps:**
+1.Create InterstitialAdManager and set posid
+2.Set callback interface which is InterstitialAdCallBack
+3.Load interstitial Ad
+4.Display interstitial Ad 
 
-**obtain Banner Ads Steps:**
-
-1.Define a Layout XML for your banner ad.
-
-2.Create CMNativeBannerView and set the size of banner or posId of banner
-
-3.set callback interface which is CMBannerAdListener
-
-4.load banner ad and display banner ad
-
-5.if the acitivity destory , suggest destory the banner view
-
-#Load banner ads in your app
-###1. Check your AndroidManifest.xml file
+#Load interstitial ads in your app
+###Check your AndroidManifest.xml file
 Be sure you have the following permissions:
 
 ```xml
@@ -33,7 +24,7 @@ Be sure you have the following permissions:
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
- _**if you integrated PEGASI SDK Ext Version , Please declare the following activities:**_ 
+***if you integrated PEGASI SDK Ext Version , Please declare the following activities:***
 
 ```xml
 <!--for Mopub -->
@@ -47,7 +38,7 @@ Be sure you have the following permissions:
         android:configChanges="keyboardHidden|orientation|screenSize"/>
 <!--for Mopub-->
 ```
- _**if you integrated PEGASI SDK Ext Version ,add this tag to your to use Google Play Services:**_ 
+***Add this tag to your to use Google Play Services:***
 
 ```xml
 <meta-data android:name="com.google.android.gms.version"
@@ -55,67 +46,63 @@ Be sure you have the following permissions:
 ```
 **Important Note:** If compiling against API Level below 13, exclude screenSize from the manifest entries.
 
-###1.Define a Layout XML for your banner ad.
-**note:** Start by including this XML block to your Activity’s or Fragment’s layout,The layout can be FrameLayout , LinearLayout etc.
-res/layout/native_ad_layout.xml
+###1.Create InterstitialAdManager and set posid 
+###2.Set callback interface which is InterstitialAdCallBack
 
-```xml
-<FrameLayout
-     android:id="@+id/origin_picks"
-     ...
-        />
-```
-###2.Create CMNativeBannerView and set the size of banner or posId of banner
+		
 ```java
-CMNativeBannerView bannerView = new CMNativeBannerView(Context);
-bannerView.setAdSize(CMBannerAdSize);
-bannerView.setPosid(mAdPosid);
+     if(interstitialAdManager == null) {
+			//step1 : create interstitialAdManager
+			//The first parameter：Context
+			//The second parameter: posid
+			interstitialAdManager = new InterstitialAdManager(this, posid);
+		}
+		//step2 : set callBack listener if you need .
+		interstitialAdManager
+				.setInterstitialCallBack(new InterstitialAdCallBack() {
+					@Override
+					public void onAdLoadFailed(int errorCode) {
+					
+					}
+
+					@Override
+					public void onAdLoaded() {
+						isAdReady = true;
+					}
+
+					@Override
+					public void onAdClicked() {
+						//ad clicked
+					}
+
+					@Override
+					public void onAdDisplayed() {
+						//ad display
+					}
+
+					@Override
+					public void onAdDismissed() {
+						//click close button that ad destory
+					}
+				});
+		isAdReady = false;
+	
 ```
-**Note:** bannerSize,only support *CMBannerAdSize.BANNER_300_250* or *CMBannerAdSize.BANNER_320_50*
-
-###3.set callback interface which is CMBannerAdListener
-
-```java
-bannerView.setAdListener(new CMBannerAdListener() {
-    @Override
-     public void onAdLoaded(CMAdView adView) {
-			//load success , do other operator
-     }
-
-    @Override
-    public void adFailedToLoad(CMAdView adView, int errorCode) {
-     	   //load failed
-    }
-
-    @Override
-    public void onAdClicked(CMAdView adView) {
-
-    }
-});
-```
-###4.load banner ad and display banner ad
-start load banner ad: 
-
-```java
-bannerView.loadAd();
-```
-display banner ad:
+###3.Load interstitial Ad
 
 ```java
-public void onAdLoaded(CMAdView ad) {
-     mLayoutContainer.removeAllViews();
-     mLayoutContainer.addView(ad);
- }
+	//step3 : start load interstitialAd by InterstitialAdManager#loadAd()
+	interstitialAdManager.loadAd();
 ```
-### 5.destory banner view 
+###4.Display interstitial Ad 	
 
 ```java
-@Override
-protected void onDestroy() {
-    super.onDestroy();
-    if(cmNativeBannerView != null){
-        cmNativeBannerView.onDestroy();
-    }
-}
+        //step4 : if load interstitialAd success ,
+		//you can show Ad by InterstitialAdManager#showAd()
+		if(interstitialAdManager != null && isAdReady) {
+			interstitialAdManager.showAd();
+		}
 ```
+
+See InterstitalAdSampleActivity.java from CMAdSDK-sample for a full example.
 
