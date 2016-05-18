@@ -33,7 +33,7 @@ Be sure you have the following permissions:
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
-== if you integrated PEGASI SDK Ext Version , Please declare the following activities: ==
+ _**if you integrated PEGASI SDK Ext Version , Please declare the following activities:**_ 
 
 ```xml
 <!--for Mopub -->
@@ -47,7 +47,7 @@ Be sure you have the following permissions:
         android:configChanges="keyboardHidden|orientation|screenSize"/>
 <!--for Mopub-->
 ```
-== Add this tag to your to use Google Play Services: ==
+ _**Add this tag to your to use Google Play Services:**_ 
 
 ```xml
 <meta-data android:name="com.google.android.gms.version"
