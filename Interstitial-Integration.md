@@ -3,14 +3,23 @@ Banner ads usually appear at the top or bottom of your app’s screen. Adding on
 # Prerequisites
 Before integrating banner ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
 #Sample code And obtain Banner Ads Steps
+
 **obtain sample code:**
+
 For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+
 **obtain Banner Ads Steps:**
+
 1.Define a Layout XML for your banner ad.
+
 2.Create CMNativeBannerView and set the size of banner or posId of banner
+
 3.set callback interface which is CMBannerAdListener
+
 4.load banner ad and display banner ad
+
 5.if the acitivity destory , suggest destory the banner view
+
 #Load banner ads in your app
 ###1. Check your AndroidManifest.xml file
 Be sure you have the following permissions:
@@ -24,7 +33,7 @@ Be sure you have the following permissions:
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
-==if you integrated PEGASI SDK Ext Version , Please declare the following activities== :
+== if you integrated PEGASI SDK Ext Version , Please declare the following activities: ==
 
 ```xml
 <!--for Mopub -->
@@ -38,7 +47,7 @@ Be sure you have the following permissions:
         android:configChanges="keyboardHidden|orientation|screenSize"/>
 <!--for Mopub-->
 ```
-==Add this tag to your to use Google Play Services:==
+== Add this tag to your to use Google Play Services: ==
 
 ```xml
 <meta-data android:name="com.google.android.gms.version"
