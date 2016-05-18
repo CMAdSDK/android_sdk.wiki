@@ -38,6 +38,8 @@
 ####SDK Ext Version API
 
 - com.cmcm.adsdk.nativead.NativeAdManager
+    
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
@@ -49,6 +51,8 @@
 </tbody>
 </table>
 - com.cmcm.baseapi.ads.INativeAd
+    
+
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
