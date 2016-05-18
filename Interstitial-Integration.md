@@ -47,7 +47,7 @@ Be sure you have the following permissions:
         android:configChanges="keyboardHidden|orientation|screenSize"/>
 <!--for Mopub-->
 ```
- _**Add this tag to your to use Google Play Services:**_ 
+ _**if you integrated PEGASI SDK Ext Version ,add this tag to your to use Google Play Services:**_ 
 
 ```xml
 <meta-data android:name="com.google.android.gms.version"
