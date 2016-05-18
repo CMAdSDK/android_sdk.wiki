@@ -2,7 +2,7 @@
 
 <table>
 <tbody>
-<tr><td>**ErrorCode**</td><td>Cause</td><td>Solution</td></tr>
+<tr><td>-ErrorCode</td><td>-Cause</td><td>-Solution</td></tr>
 <tr><td>10001</td><td>Failed to load the configuration file</td><td>Confirm wether configed the file in the Advertising platform</td></tr>
 <tr><td>10002</td><td>Have no Ad data</td><td>Make sure Ads get ready in the Advertising platform</td></tr>
 <tr><td>10003</td><td>10001</td><td>10001</td></tr>
