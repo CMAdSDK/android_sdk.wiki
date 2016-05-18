@@ -11,3 +11,7 @@
   - [[Native Ads API|Native Ads API]]
   - [[Banner Ads API |Banner Ads API]]
   - [[Interstitial Ads API|Interstitial Ads API]]
+
+### PEGASI SDK Error Code
+
+  - [[PEGASI Error Code|PEGASI Error Code]]
