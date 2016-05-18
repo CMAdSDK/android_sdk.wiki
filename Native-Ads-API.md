@@ -34,11 +34,11 @@
 
 ####SDK Ext Version API
 
-- com.cmcm.adsdk.nativead.NativeAdManager
+- com.cmcm.adsdk.nativead.NativeAdManagerEx
 <table>
 <tbody>
 <tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
-<tr><td>NativeAdManagerMini(Context context, String posid)</td><td>NativaAdManagerMini construct function</td></tr>
+<tr><td>NativeAdManagerEx(Context context, String posid)</td><td>NativaAdManagerEx construct function</td></tr>
 <tr><td>setNativeAdListener(INativeAdLoaderListener listener)</td><td>set callback interface</td></tr>
 <tr><td>loadAd( )</td><td>concurrent load ads</td></tr>
 <tr><td>preloadAd( )</td><td>sequence load ads</td></tr>
