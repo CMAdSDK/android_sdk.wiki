@@ -1,9 +1,10 @@
 ####SDK Base Version API
 
 ### com.cmcm.adsdk.nativead.NativeAdManagerMini
+
 <table>
 <tbody>
-<tr><td><caption>Methodology</caption></td><td>**Method Introduction**</td></tr>
+<tr><td>**Methodology**</td><td>**Method Introduction**</td></tr>
 <tr><td>NativeAdManagerMini(Context context, String posid)</td><td>NativaAdManagerMini construct function</td></tr>
 <tr><td>setNativeAdListener(INativeAdLoaderListener listener)</td><td>set callback interface</td></tr>
 <tr><td>loadAd( )</td><td>concurrent load ads</td></tr>
