@@ -53,7 +53,7 @@ dependencies {
 Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to the bundle you are integrating.
 ####1.PEGASI SDK World Base Version
 
-######Declare the following permissions:
+#####Declare the following permissions:
 
 ```xml
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
@@ -80,7 +80,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 #####2.2、Configure other information:
 if you integrated Mopub , Please declare the following activities:
 
-```
+```xml
 <!--for Mopub -->
  <activity android:name="com.mopub.mobileads.MoPubActivity"
         android:configChanges="keyboardHidden|orientation|screenSize"/>
@@ -94,7 +94,7 @@ if you integrated Mopub , Please declare the following activities:
 ```
 Add this tag to your <application> to use Google Play Services:
 
-```
+```xml
  <meta-data android:name="com.google.android.gms.version"
         android:value="@integer/google_play_services_version" />
 ```
