@@ -1,4 +1,4 @@
-* com.cmcm.adsdk.banner.CMNativeBannerView
+###  com.cmcm.adsdk.banner.CMNativeBannerView
 
 Methodology | Method Introduction
 ------- | -------
@@ -8,15 +8,15 @@ setAdListener(CMBannerAdListener listener) | Set banner callback interface
 loadAd() | downloading ad
 prepare() | after the success of the load needs to display ads invoke this method
 
-- com.cmcm.adsdk.banner.CMBannerAdSize
+###  com.cmcm.adsdk.banner.CMBannerAdSize
 
 Parameter Name | Parameters description
 ------- | -------
 CMBannerAdSize.BANNER_320_50 | 320 * 50 size
 CMBannerAdSize.BANNER_300_250 | 320 * 250 size
-- com.cmcm.adsdk.banner.CMBannerAdListener
 
 
+ ### com.cmcm.adsdk.banner.CMBannerAdListener
 
 Methodology | Method Introduction
 ------- | -------
