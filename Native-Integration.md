@@ -196,7 +196,7 @@ _**Note:**_ you have to bind(registerView) the ad with the mAdView,this step is 
 ```
 **notice:**unregisterView should be used when the ad no need to show.
 ```java
- // step2: register view for ad
+ // unregister view for ad
  mNativeAd.unregisterView();
 ```
 ####3.2  SDK Ext Version
