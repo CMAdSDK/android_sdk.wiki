@@ -3,12 +3,19 @@ Interstitial ads provide full-screen experiences, commonly incorporating rich me
 # Prerequisites
 Before integrating banner ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
 #Sample code And obtain Interstitial Ads Steps
+
 **obtain sample code:**
+
 For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+
 **obtain Interstitial Ads Steps:**
+
 1.Create InterstitialAdManager and set posid
+
 2.Set callback interface which is InterstitialAdCallBack
+
 3.Load interstitial Ad
+
 4.Display interstitial Ad 
 
 #Load interstitial ads in your app
