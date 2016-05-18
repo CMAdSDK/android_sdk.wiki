@@ -16,7 +16,7 @@ CMBannerAdSize.BANNER_320_50 | 320 * 50 size
 CMBannerAdSize.BANNER_300_250 | 320 * 250 size
 
 
- ### com.cmcm.adsdk.banner.CMBannerAdListener
+### com.cmcm.adsdk.banner.CMBannerAdListener
 
 Methodology | Method Introduction
 ------- | -------
