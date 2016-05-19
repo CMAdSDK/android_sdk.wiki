@@ -7,7 +7,7 @@
 <tr><td>10001</td><td>Failed to load the configuration file</td><td>Confirm wether configed the file in the Advertising platform</td></tr>
 <tr><td>10002</td><td>Have no Ad data</td><td>Make sure Ads get ready in the Advertising platform</td></tr>
 <tr><td>10003</td><td>Internal Error</td><td>Please feed back,we will check out.</td></tr>
-<tr><td>10004</td><td>Time out</td><td>The current network is unstable or the network is slow, please checkthe network environment or try again later</td></tr>
+<tr><td>10004</td><td>Time out</td><td>The current network is unstable or the network is slow, please check the network environment or try again later</td></tr>
 <tr><td>10005</td><td>The mediation adapter in the sdk not match the configuration file.</td><td>Make sure the name of adapter in configuration file match with the adapter offered you.</td></tr>
 <tr><td>10006</td><td>NETWORK_ERROR</td><td>The error code has been discontinued.</td></tr>
 <tr><td>10007</td><td>Too frequently to load ad</td><td>Please retrying latert or clear the application data and retry.</td></tr>
