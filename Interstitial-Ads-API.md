@@ -1,5 +1,5 @@
-# Interstitail Ad API
-The SDK Base Version APIs are the same as the SDK Ext Version APIs.
+# The main APIs for the Interstitail Ad
+The SDK Base Version APIs of the Interstitail Ad are the same as the SDK Ext Version.
 * **com.cmcm.adsdk.interstitial.InterstitialAdManager**
 
 	Methodology | Method Description
