@@ -1,3 +1,6 @@
+# The main APIs for the Native Ad
+The SDK Base Version APIs of the Native Ad are a little different from the SDK Ext Version.
+
 ####SDK Base Version API
 The API for SDK Base Version :
 * **com.cmcm.adsdk.nativead.NativeAdManagerMini** 
