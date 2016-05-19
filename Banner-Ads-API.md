@@ -11,12 +11,6 @@ The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version.
 	loadAd() | downloading ad
 	prepare() | after the success of the load needs to display ads invoke this method
 
-* **com.cmcm.adsdk.banner.CMBannerAdSize**
-
-	Parameter Name | Parameters description
-	------- | -------
-	CMBannerAdSize.BANNER_320_50 | 320 * 50 size         
-	CMBannerAdSize.BANNER_300_250 | 320 * 250 size
 	
 	
 * 	**com.cmcm.adsdk.banner.CMBannerAdListener**
@@ -27,4 +21,9 @@ The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version.
 	adFailedToLoad(CMAdView view, int error) | ad request failure
 	onAdClicked(CMAdView view) | ad click
 
+* **com.cmcm.adsdk.banner.CMBannerAdSize**
 
+	Parameter Name | Parameters description
+	------- | -------
+	CMBannerAdSize.BANNER_320_50 | 320 * 50 size         
+	CMBannerAdSize.BANNER_300_250 | 320 * 250 size
