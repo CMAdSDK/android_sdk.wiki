@@ -1,5 +1,7 @@
 ### [[Home]]
-### [[Getting Started]]
+### Hello PEGASI SDK
+  - [[Getting Started|Getting Started]]
+
 ### Integrating the PEGASI SDK
 
   - [[Integrating Native Ads|Native Integration]]
