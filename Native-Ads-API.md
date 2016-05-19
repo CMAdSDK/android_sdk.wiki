@@ -30,6 +30,13 @@ The APIs for SDK Base Version :
 	registerViewForInteraction(View view) | bundle ad view with ad itself(requested)
 	unregisterView() | unbundling ad view with ad itself(requested)
 
+* **com.cmcm.baseapi.ads.INativeAdLoaderListener**
+
+	Methodology | Method Introduction
+	------- | -------
+	onAdLoaded() | ad request success
+	adFailedToLoad(int error) | ad request failure
+	adClicked(INativeAd ad) | ad click
 
 ####SDK Ext Version APIs
 The APIs for SDK Ext Version :
@@ -59,3 +66,11 @@ The APIs for SDK Ext Version :
 	setImpressionListener(ImpressionListener listener) | set callback after SDK ad impression report
 	registerViewForInteraction(View view) | bundle ad view with ad itself(requested)
 	unregisterView() | unbundling ad view with ad itself(requested)
+
+* **com.cmcm.baseapi.ads.INativeAdLoaderListener**
+
+	Methodology | Method Introduction
+	------- | -------
+	onAdLoaded() | ad request success
+	adFailedToLoad(int error) | ad request failure
+	adClicked(INativeAd ad) | ad click
