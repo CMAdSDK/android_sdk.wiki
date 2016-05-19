@@ -1,5 +1,5 @@
 # The main APIs for the Native Ad
-The SDK Base Version APIs of the Native Ad are a little different from the SDK Ext Version.
+The SDK Base Version APIs of the Native Ad is a little different from the SDK Ext Version.
 
 ####SDK Base Version APIs
 The APIs for SDK Base Version :
