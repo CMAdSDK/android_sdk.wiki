@@ -1,5 +1,5 @@
 # The main APIs for the Banner
-The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version APIs of the Banner Ad .
+The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version.
 
 * **com.cmcm.adsdk.banner.CMNativeBannerView**
 
