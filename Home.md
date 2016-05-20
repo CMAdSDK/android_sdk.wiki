@@ -1,4 +1,4 @@
-##- [Download SDK](https://github.com/CMAdSDK/android_sdk.git)
+## ->[Download SDK](https://github.com/CMAdSDK/android_sdk.git)
 
 ### Hello PEGASI SDK
   - [[Getting Started|Getting Started]]
