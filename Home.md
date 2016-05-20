@@ -1,6 +1,7 @@
+- [Download Demo and SDK](https://github.com/CMAdSDK/android_sdk.git)
+
 ### Hello PEGASI SDK
   - [[Getting Started|Getting Started]]
-  - [Demo and SDK Download](https://github.com/CMAdSDK/android_sdk.git)
 
 ### Integrating the PEGASI SDK
 
