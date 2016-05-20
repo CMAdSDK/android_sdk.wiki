@@ -17,7 +17,7 @@ Android 2.3.1(API Version 9) and up
 
 
 ## Adding as Compiled .aar
-Copy .arr file to libs of project,add code to Gradle script.
+Copy .aar file to libs of project,add code to Gradle script.
 Open your project's build.gradle file and add the below lines :
 ####1.PEGASI SDK World Base Version
 ```gradle
