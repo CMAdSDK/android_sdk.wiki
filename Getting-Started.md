@@ -28,7 +28,7 @@ flatDir {
 }
 
 dependencies {
-	compile(name: 'cmadsdk_world_base_V3.4.1', ext: 'aar')
+	compile(name: 'cmadsdk_world_base_V3.4.3', ext: 'aar')
 }
 ```
 ####2.PEGASI SDK World Ext Version
@@ -41,7 +41,7 @@ flatDir {
 }
 
 dependencies {
-	compile(name: 'cmadsdk_world_ext_V3.4.1', ext: 'aar')
+	compile(name: 'cmadsdk_world_ext_V3.4.3', ext: 'aar')
 	//notice:integration Admob need to add these aar 
 	compile(name: 'play-services-ads-7.8.0', ext: 'aar')
 	compile(name: 'play-services-analytics-7.8.0', ext: 'aar')
