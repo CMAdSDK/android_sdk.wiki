@@ -102,6 +102,105 @@ Add this tag to your <application> to use Google Play Services:
 * If you're compiling against APIs below 13, you should exclude screenSize from the manifest entries.
 * Make sure the com.mopub.mobileads.MraidVideoPlayerActivity is added to your manifest. Without it, video ads will not work correctly.
 
+##Proguard Script
+Add the following script in your proguard script:
+### 1.SDK Base Version :
+```gradle
+ -keep class com.cmcm.adsdk.** { *;}
+```
+### 2.SDK Ext Version :
+#####2.1、NativeAd Proguard script 
+```gradle
+ -dontwarn com.cmcm.adsdk.**
+-dontwarn com.cleanmaster.**
+-dontwarn com.facebook.ads.**
+-keep class com.facebook.ads.**{*;}
+-keep class  com.cmcm.adsdk.** { *;}
+-keep class  com.cleanmaster.** { *;}
+```
+#####2.2、add Mopub Proguard script(if you integrated Mopub) 
+```gradle
+ -keep class  com.mopub.nativeads.*{*;}
+-keep class  com.mopub.common.**{*;}
+-keep class  com.mopub.network.**{*;}
+-dontwarn com.mopub.**
+-keep class com.cmcm.adsdk.nativead.MopubNativeAdLoader{
+        <fields>;
+        <methods>;
+}
+-keep class com.mopub.mobileads.MoPubActivity{
+        <fields>;
+        <methods>;
+}
+-keep class com.mopub.mobileads.MraidActivity{
+        <fields>;
+        <methods>;
+}
+-keep class com.mopub.common.MoPubBrowser{
+        <fields>;
+        <methods>;
+}
+-keep class com.mopub.mobileads.MraidVideoPlayerActivity{
+        <fields>;
+        <methods>;
+}
+
+```
+#####2.3、Admob Proguard script(if you integrated Admob) 
+```gradle
+ -keep class com.cmcm.adsdk.nativead.AdmobNativeLoader{
+      <fields>;
+      <methods>;
+}
+-keep public class com.google.android.gms.ads.**{
+    public *;
+}
+# For old ads classes
+-keep public class com.google.ads.**{
+    public *;
+}
+
+# For mediation
+-keepattributes *Annotation*
+# Other required classes for Google Play Services
+# Read more at http://developer.android.com/google/play-services/setup.html
+-keep class * extends java.util.ListResourceBundle {
+    protected Object[][] getContents();
+}
+-keep public class com.google.android.gms.common.internal.safeparcel.SafeParcelable {
+    public static final *** NULL;
+}
+-keepnames @com.google.android.gms.common.annotation.KeepName class *
+-keepclassmembernames class * {
+    @com.google.android.gms.common.annotation.KeepName *;
+}
+-keepnames class * implements android.os.Parcelable {
+    public static final ** CREATOR;
+}
+```
+
+#####2.4、Yahoo Proguard script(if you integrated Yahoo) 
+```gradle
+ -keep class com.cmcm.adsdk.nativead.FlurryNativeLoader{
+    <fields>;
+    <methods>;
+ }
+keep class com.flurry.** { *; }
+dontwarn com.flurry.**
+keepattributes *Annotation*,EnclosingMethod
+
+keepclasseswithmembers class * {
+   public <init>(android.content.Context, android.util.AttributeSet, int);
+}
+
+#If you are using the Google Mobile Ads SDK, add the following:
+# Preserve GMS ads classes 
+keep class com.google.android.gms.ads.** { *; }
+dontwarn com.google.android.gms.ads.**
+#If you are using the Google Play Services
+# Preserve GMS classes to enable fetching the Advertising ID 
+keep class com.google.android.gms.**```
+
 ##Displaying Ads
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on [the Native Ad](https://github.com/CMAdSDK/android_sdk/wiki/Native-Integration) , [the Banner Ad](https://github.com/CMAdSDK/android_sdk/wiki/Banner-Integration) or [Interstitial Ad](https://github.com/CMAdSDK/android_sdk/wiki/Interstitial-Integration) pages.
 
