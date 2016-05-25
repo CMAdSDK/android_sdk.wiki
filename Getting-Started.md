@@ -199,7 +199,10 @@ keep class com.google.android.gms.ads.** { *; }
 dontwarn com.google.android.gms.ads.**
 #If you are using the Google Play Services
 # Preserve GMS classes to enable fetching the Advertising ID 
-keep class com.google.android.gms.**```
+keep class com.google.android.gms.**
+```
+
+
 
 ##Displaying Ads
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on [the Native Ad](https://github.com/CMAdSDK/android_sdk/wiki/Native-Integration) , [the Banner Ad](https://github.com/CMAdSDK/android_sdk/wiki/Banner-Integration) or [Interstitial Ad](https://github.com/CMAdSDK/android_sdk/wiki/Interstitial-Integration) pages.
