@@ -104,11 +104,11 @@ Add this tag to your <application> to use Google Play Services:
 
 ##Proguard Script
 Add the following script in your proguard script:
-### 1.SDK Base Version :
+#### 1.SDK Base Version :
 ```gradle
  -keep class com.cmcm.adsdk.** { *;}
 ```
-### 2.SDK Ext Version :
+#### 2.SDK Ext Version :
 #####2.1、NativeAd Proguard script 
 ```gradle
  -dontwarn com.cmcm.adsdk.**
