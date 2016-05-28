@@ -64,7 +64,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
-####2.PEGASI SDK World Ext Version
+####2. PEGASI SDK World Ext Version
 
 #####2.1、Declare the following permissions:
 ```xml
@@ -78,7 +78,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 
 
 #####2.2、Configure other information:
-if you integrated Mopub , Please declare the following activities:
+if you integrated Mopub, please declare the following activities:
 
 ```xml
 <!--for Mopub -->
@@ -118,7 +118,7 @@ Add the following script in your proguard script:
 -keep class  com.cmcm.adsdk.** { *;}
 -keep class  com.cleanmaster.** { *;}
 ```
-#####2.2、add Mopub Proguard script(if you integrated Mopub) 
+#####2.2、add Mopub Proguard script (if you integrated Mopub) 
 ```gradle
  -keep class  com.mopub.nativeads.*{*;}
 -keep class  com.mopub.common.**{*;}
@@ -146,7 +146,7 @@ Add the following script in your proguard script:
 }
 
 ```
-#####2.3、Admob Proguard script(if you integrated Admob) 
+#####2.3、Admob Proguard script (if you integrated Admob) 
 ```gradle
  -keep class com.cmcm.adsdk.nativead.AdmobNativeLoader{
       <fields>;
@@ -179,7 +179,7 @@ Add the following script in your proguard script:
 }
 ```
 
-#####2.4、Yahoo Proguard script(if you integrated Yahoo) 
+#####2.4、Yahoo Proguard script (if you integrated Yahoo) 
 ```gradle
  -keep class com.cmcm.adsdk.nativead.FlurryNativeLoader{
     <fields>;
