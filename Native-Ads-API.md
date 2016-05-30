@@ -11,7 +11,7 @@ The APIs for SDK Base Version :
 	setNativeAdListener(INativeAdLoaderListener listener)| set callback interface
 	loadAd( )| concurrent load ads
 	preloadAd( )| sequence load ads
-	getAd( )| get ads
+	getAd( )| get ads（Please make sure that the loadAd() is called and return success before use getAd() ）
 	
 * **com.cmcm.baseapi.ads.INativeAd**
 
