@@ -5,7 +5,7 @@ The SDK Base Version APIs of the Interstitail Ad are the same as the SDK Ext Ver
 	Methodology | Method Description
 	------- | -------
 	loadAd() | ad downloading
-	showAd() | ad display
+	showAd() | ad display（Please make sure that the loadAd() is called and return success before use showAd() ）
 	setInterstitialCallBack(InterstitialAdCallBack listener) | set callback interface
 	setInterstialOverClickEnable(boolean enable) | set whether the shaded are response or not when cliked (no response in default)
 	
