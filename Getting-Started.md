@@ -185,21 +185,21 @@ Add the following script in your proguard script:
     <fields>;
     <methods>;
  }
-keep class com.flurry.** { *; }
+-keep class com.flurry.** { *; }
 dontwarn com.flurry.**
-keepattributes *Annotation*,EnclosingMethod
+-keep attributes *Annotation*,EnclosingMethod
 
-keepclasseswithmembers class * {
+-keep classeswithmembers class * {
    public <init>(android.content.Context, android.util.AttributeSet, int);
 }
 
 #If you are using the Google Mobile Ads SDK, add the following:
 # Preserve GMS ads classes 
-keep class com.google.android.gms.ads.** { *; }
+-keep class com.google.android.gms.ads.** { *; }
 dontwarn com.google.android.gms.ads.**
 #If you are using the Google Play Services
 # Preserve GMS classes to enable fetching the Advertising ID 
-keep class com.google.android.gms.**
+-keep class com.google.android.gms.**
 ```
 
 
