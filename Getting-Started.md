@@ -111,7 +111,7 @@ Add the following script in your proguard script:
 #### 2.SDK Ext Version :
 #####2.1、NativeAd Proguard script 
 ```gradle
- -dontwarn com.cmcm.adsdk.**
+-dontwarn com.cmcm.adsdk.**
 -dontwarn com.cleanmaster.**
 -dontwarn com.facebook.ads.**
 -keep class com.facebook.ads.**{*;}
@@ -120,7 +120,7 @@ Add the following script in your proguard script:
 ```
 #####2.2、add Mopub Proguard script (if you integrated Mopub) 
 ```gradle
- -keep class  com.mopub.nativeads.*{*;}
+-keep class  com.mopub.nativeads.*{*;}
 -keep class  com.mopub.common.**{*;}
 -keep class  com.mopub.network.**{*;}
 -dontwarn com.mopub.**
@@ -161,7 +161,7 @@ Add the following script in your proguard script:
 }
 
 # For mediation
--keepattributes *Annotation*
+-keep attributes *Annotation*
 # Other required classes for Google Play Services
 # Read more at http://developer.android.com/google/play-services/setup.html
 -keep class * extends java.util.ListResourceBundle {
@@ -170,11 +170,11 @@ Add the following script in your proguard script:
 -keep public class com.google.android.gms.common.internal.safeparcel.SafeParcelable {
     public static final *** NULL;
 }
--keepnames @com.google.android.gms.common.annotation.KeepName class *
--keepclassmembernames class * {
+-keep names @com.google.android.gms.common.annotation.KeepName class *
+-keep classmembernames class * {
     @com.google.android.gms.common.annotation.KeepName *;
 }
--keepnames class * implements android.os.Parcelable {
+-keep names class * implements android.os.Parcelable {
     public static final ** CREATOR;
 }
 ```
