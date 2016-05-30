@@ -18,6 +18,4 @@
 
   - [[Error Code|Error Code]]
 
-### PEGASI SDK Insert Adapter
 
-  - [[Insert Adapter|Insert Adapter]]
