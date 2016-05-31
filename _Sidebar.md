@@ -3,7 +3,7 @@
   - [[Getting Started|Getting Started]]
 
 ### Integrating the PEGASI SDK
-
+  - [[Initializing SDK|Initializing SDK]]
   - [[Integrating Native Ads|Native Integration]]
   - [[Integrating Banner Ads|Banner Integration]]
   - [[Integrating Interstitial Ads|Interstitial Integration]]
