@@ -21,19 +21,3 @@ public class MyApplication extends Application {
     }
 }
 ```
-## Updating your AndroidManifest.xml
-
-update your application name，for example:
-
-```xml
-  <application
-        android:allowBackup="true"
-        android:name="com.cmcm.ads.MyApplication" //update your application name
-        android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name"
-        android:theme="@style/AppTheme" >
-        <activity android:name=".MainActivity">
-        ...
-        ...
-   </application>
-```
