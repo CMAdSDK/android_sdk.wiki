@@ -20,5 +20,10 @@
 <tr><td>10014</td><td>No any loader called.</td><td>Confirm wether configed the proguard file.</td></tr>
 <tr><td>10015</td><td>The length of posid not correct</td><td>Please check the posid,make sure it's right.posid should like “1094101”.</td></tr>
 <tr><td>10016</td><td>The type of Ad manager used not match with the configuration file.</td><td>Make sure the type of Ad manager used match with the configuration file in the Advertising platform.</td></tr>
+<tr><td>10017</td><td>
+Mid length error</td><td>Please check your Mid.</td></tr>
+<tr><td>10018</td><td>SDK is not initialized.</td><td>
+Please Use [CMAdManager.applicationInit (Context context, String mid, String channelId)]
+initialization.</td></tr>
 </tbody>
 </table>
