@@ -1,5 +1,5 @@
 ## Init SDK
-Before you integrate advertisement,Please initialize PEGASI SDK. At the same time ,we strongly recommended that initialization in the onCreate method of Application. For example:
+Please initialize PEGASI SDK before you integrate advertisement, we highly recommend you call the onCreate method in Application class. For example:
 ```java
 /**
  * it is strongly recommended that custom Application
