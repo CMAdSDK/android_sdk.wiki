@@ -24,7 +24,7 @@ public class MyApplication extends Application {
          *  if you don't hava imageLoad module in local please reference CMAdSDKdemo to add MyImageLoadListener
          *
          */
-           // CMAdManagerFactory.setImageDownloadListener(new MyImageLoadListener());
+          // CMAdManagerFactory.setImageDownloadListener(new MyImageLoadListener());
     }
 }
 ```
