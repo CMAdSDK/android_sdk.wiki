@@ -18,9 +18,10 @@ public class MyApplication extends Application {
 
         //if you want to print debug log ,set it
         //CMAdManager.enableLog();
-		//if you access Interstitial and Banner ad you must set it 
-		//MyImageLoadListener() if you hava imageLoad module in local  the MyImageLoadListener is imageLoad   //module if you don't hava imageLoad module in local please reference CMAdSDKdemo to add //MyImageLoadListener
-		// CMAdManagerFactory.setImageDownloadListener(new MyImageLoadListener())
+	//if you access Interstitial and Banner ad you must set it 
+	//MyImageLoadListener() if you hava imageLoad module in local  the MyImageLoadListener is            imageLoad  module 
+       if you don't hava imageLoad module in local please reference CMAdSDKdemo to add MyImageLoadListener
+	// CMAdManagerFactory.setImageDownloadListener(new MyImageLoadListener())
     }
 }
 ```
