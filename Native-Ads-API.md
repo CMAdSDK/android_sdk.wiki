@@ -24,6 +24,7 @@ The APIs for SDK Base Version :
 	getAdCallToAction() | ad button text
 	getAdStarRating() | ad star score（can be null）
 	getAdSocialContext() | ad download amount or website（can be null）
+        getExtPics() | three pics uri
 	hasExpired() | check ad expired（true mean expired）
 	isDownLoadApp() | check download type app (true: yes false: no null: no information
 	setImpressionListener(ImpressionListener listener) | set callback after SDK ad impression report
@@ -61,6 +62,7 @@ The APIs for SDK Ext Version :
 	getAdCallToAction() | ad button text
 	getAdStarRating() | ad star score（can be null）
 	getAdSocialContext() | ad download amount or website（can be null）
+        getExtPics() | three pics uri
 	hasExpired() | check ad expired（true mean expired）
 	isDownLoadApp() | check download type app (true: yes false: no null: no information
 	setImpressionListener(ImpressionListener listener) | set callback after SDK ad impression report
