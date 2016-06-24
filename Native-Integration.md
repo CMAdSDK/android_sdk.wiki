@@ -151,7 +151,7 @@ custom a layout for Native ad ,see ***native_ad_layout.xml*** from [CMAdSDK-base
                 />
     </RelativeLayout>
 </LinearLayout>
-// If access to the three graphics advertising , you need to add a new ad style layout diagram of a three
+// If you want to display the three pictures advertising , you need to add a layout file as below: 
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
