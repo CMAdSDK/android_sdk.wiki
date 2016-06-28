@@ -25,6 +25,8 @@ Mid length error</td><td>Please check your Mid.</td></tr>
 <tr><td>10018</td><td>SDK is not initialized.</td><td>
 Please Use [CMAdManager.applicationInit (Context context, String mid, String channelId)]
 initialization. see [[Initializing SDK|Initializing SDK]]
+<tr><td>10019</td><td>
+The parameter in the config file is null </td><td>Please make sure the config file has filled the parameter.</td></tr>
 </td></tr>
 </tbody>
 </table>
