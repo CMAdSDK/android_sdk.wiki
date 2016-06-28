@@ -5,7 +5,7 @@
 	------- | -------
         VastAd(Context context, String posId) | create an instance of VastAd,parameters:Context and posid.
 	load() | ad downloading
-	setListener(VastVideoListener vastVideoListener) | set callback interface vastVideoListener.
+	setListener(VastAd.VastVideoListener vastVideoListener) | set callback interface vastVideoListener.
 	createVastView(VastVideoProgressListener vastVideoProgressListener) | create a instance of VastView to be showed,parameter is the interface vastVideoProgressListener.
 
 * **com.cmcm.picks.internal.vastvideo.VastView**
@@ -17,15 +17,13 @@
         onPause() | the lifecycle method of VastView(as a view).
         onDestroy() | the lifecycle method of VastView(as a view).
 	
-* **com.cmcm.adsdk.interstitial.InterstitialAdCallBack**
+* **com.cmcm.picks.VastAd.vastVideoListener**
 
 	Methodology | Method Description
 	--------------- |   -----------------
-		onAdLoaded( )	 | ad request implement                      
-	onAdLoadFailed( ) | ad request failure
-	onAdClicked( ) | ad click
-	onAdDisplayed( ) | ad display
-	onAdDismissed(int errorcode)	 | click ‘close’ button to close ad unit
+	onLoadSuccess()	 | ad loaded successfully                       
+	onLoadError(int errorCode) | ad request failure
+
 
 
 
