@@ -17,13 +17,20 @@
         onPause() | the lifecycle method of VastView(as a view).
         onDestroy() | the lifecycle method of VastView(as a view).
 	
-* **com.cmcm.picks.VastAd.vastVideoListener**
+* **com.cmcm.picks.internal.vastvideo.VastVideoProgressListener**
 
 	Methodology | Method Description
 	--------------- |   -----------------
 	onLoadSuccess()	 | ad loaded successfully                       
 	onLoadError(int errorCode) | ad request failure
 
+* **com.cmcm.picks.VastAd.vastVideoListener**
 
+	Methodology | Method Description
+	--------------- |   -----------------
+	onVastVideoShow() | the vast ad begin to display.
+	onVastVideoShowFail(String errorInfo) | the vast ad showed failure
+        onVastVideoComplete() | the vast ad display completed.
+        onVastVideoClick() | click the vast ad fot details. 
 
 
