@@ -40,68 +40,68 @@ Be sure you have the following permissions:
 
 		
 ```java
-        //setp1 : create a instance of VastAd
-        //The first parameter：Context
-        //The second parameter: posid
-        vastAd = new VastAd(this, mAdPosid);
+   //setp1 : create a instance of VastAd
+   //The first parameter：Context
+   //The second parameter: posid
+   vastAd = new VastAd(this, mAdPosid);
 
-        //set callback listener(VastVideoListener)
-        vastAd.setListener(new VastAd.VastVideoListener(){
-            @Override
-            public void onLoadSuccess() {
-                clean();
-                Toast.makeText(VastSampleActivity.this, "vastAd onLoadSuccess", Toast.LENGTH_SHORT).show();
-            }
+   //set callback listener(VastVideoListener)
+   vastAd.setListener(new VastAd.VastVideoListener(){
+       @Override
+       public void onLoadSuccess() {
+           clean();
+           Toast.makeText(VastSampleActivity.this, "vastAd onLoadSuccess", Toast.LENGTH_SHORT).show();
+       }
 
-            @Override
-            public void onLoadError(int errorCode) {
-                viewSetEnabled(true);
-                Toast.makeText(VastSampleActivity.this, "load error,errorCode =" + errorCode, Toast.LENGTH_SHORT).show();
-            }
-        });
+       @Override
+       public void onLoadError(int errorCode) {
+           viewSetEnabled(true);
+           Toast.makeText(VastSampleActivity.this, "load error,errorCode =" + errorCode, Toast.LENGTH_SHORT).show();
+       }
+   });
 	
 ```
 ###2.Load Vast Ad
 
 		
 ```java
-        //step2 : start load  Vast Ad
-        vastAd.load();
+   //step2 : start load  Vast Ad
+   vastAd.load();
 	
 ```
 ###3.Create VastView  for display.
 
 ```java
-	    //step3: create VastView
-         mVastView = vastAd.createVastView(new  VastVideoProgressListener {
+   //step3: create VastView
+   mVastView = vastAd.createVastView(new  VastVideoProgressListener {
 
-        @Override
-        public void onVastVideoShow() {
-            Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoShow");
-        }
+   @Override
+   public void onVastVideoShow() {
+       Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoShow");
+   }
 
-        @Override
-        public void onVastVideoShowFail(String errorInfo) {
-            Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoShowFail:" + errorInfo);
-        }
+   @Override
+   public void onVastVideoShowFail(String errorInfo) {
+       Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoShowFail:" + errorInfo);
+   }
 
-        @Override
-        public void onVastVideoComplete() {
-            Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoComplete");
-        }
-        @Override
-        public void onVastVideoClick() {
-            Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoClick");
-        }});
+   @Override
+   public void onVastVideoComplete() {
+       Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoComplete");
+   }
+   @Override
+   public void onVastVideoClick() {
+       Log.i(VastSampleActivity.class.getSimpleName(), "onVastVideoClick");
+   }});
 ```
 ###4.Add the VastView to the your view container and display vast Ad 	
 
 ```java
-        // remove old ad view
-		vast_parent.removeAllViews();
-		// add the VastView
-        vast_parent.addView(mVastView);
-        mVastView.show();
+   // remove old ad view
+   vast_parent.removeAllViews();
+   // add the VastView
+   vast_parent.addView(mVastView);
+   mVastView.show();
 ```
 
 See VastSampleActivity.java from CMAdSDK-sample for a full example.
