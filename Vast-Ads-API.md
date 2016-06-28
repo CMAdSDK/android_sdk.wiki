@@ -4,10 +4,18 @@
 	Methodology | Method Description
 	------- | -------
         VastAd(Context context, String posId) | create an instance of VastAd,parameters:Context and posid.
-	loadAd() | ad downloading
-	showAd() | ad display（Please make sure that the loadAd() is called and return success before use showAd() ）
-	setInterstitialCallBack(InterstitialAdCallBack listener) | set callback interface
-	setInterstialOverClickEnable(boolean enable) | set whether the shaded are response or not when cliked (no response in default)
+	load() | ad downloading
+	setListener(VastVideoListener vastVideoListener) | set callback interface vastVideoListener.
+	createVastView(VastVideoProgressListener vastVideoProgressListener) | create a instance of VastView to be showed,parameter is the interface vastVideoProgressListener.
+
+* **com.cmcm.picks.internal.vastvideo.VastView**
+
+	Methodology | Method Description
+	------- | -------
+        show() | show the vast ad and play the video.
+	onResume() | the lifecycle method of VastView(as a view).
+        onPause() | the lifecycle method of VastView(as a view).
+        onDestroy() | the lifecycle method of VastView(as a view).
 	
 * **com.cmcm.adsdk.interstitial.InterstitialAdCallBack**
 
