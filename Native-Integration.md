@@ -1,7 +1,7 @@
 # Native Ads Integration for Android
 Native ads let you easily monetize your app in a way that’s consistent with its existing design. 
 # Prerequisites
-Before integrating banner ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
+Before integrating native ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
 #Sample code And obtain Native Ads Steps
 
 **obtain sample code:**
