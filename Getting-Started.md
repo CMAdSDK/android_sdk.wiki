@@ -21,7 +21,7 @@ Android 2.3.1(API Version 9) and up
 ## Adding as Compiled .aar
 Copy .aar file to libs of project,add code to Gradle script.
 Open your project's build.gradle file and add the below lines :
-####1.PEGASI SDK World Base Version
+
 ```gradle
 repositories {
 flatDir {
@@ -33,23 +33,7 @@ dependencies {
 	compile(name: 'cmadsdk_world_base_V3.4.3', ext: 'aar')
 }
 ```
-####2.PEGASI SDK World Ext Version
 
-```gradle
-repositories {
-flatDir {
-      dirs 'libs'
-    }
-}
-
-dependencies {
-	compile(name: 'cmadsdk_world_ext_V3.4.3', ext: 'aar')
-	//notice:integration Admob need to add these aar 
-	compile(name: 'play-services-ads-7.8.0', ext: 'aar')
-	compile(name: 'play-services-analytics-7.8.0', ext: 'aar')
-	compile(name: 'play-services-base-7.8.0', ext: 'aar')
-}
-```
 
 ##Updating your Android Manifest
 Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to the bundle you are integrating.
