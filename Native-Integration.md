@@ -169,7 +169,7 @@ Init native ad data for layout,see ***OrionNativeAdview.java*** from [CMAdSDK-ba
 			//Access Triple Image ads filling style
 			if(ad.getAdTypeName().equals(Const.KEY_CM) && ((Ad)ad.getAdObject()).getAppShowType() == Ad.SHOW_TYPE_NEWS_THREE_PIC){
                 mNativeAdView = View.inflate(mContext,R.layout.native_ad_three_pics,this);
-				//获取三图的广告图片uri
+				//obtain picture uri
                 List<String> pics = ad.getExtPics();
                 ImageView img1 = (ImageView)mNativeAdView.findViewById(R.id.iv_pic1);
                 ImageView img2 =(ImageView)mNativeAdView.findViewById(R.id.iv_pic2);
