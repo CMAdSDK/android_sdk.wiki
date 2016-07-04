@@ -37,9 +37,7 @@ dependencies {
 
 ##Updating your Android Manifest
 Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to the bundle you are integrating.
-####1.PEGASI SDK World Base Version
-
-#####Declare the following permissions:
+#### 1、1 Declare the following permissions:
 
 ```xml
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
@@ -50,20 +48,7 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
-####2. PEGASI SDK World Ext Version
-
-#####2.1、Declare the following permissions:
-```xml
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-<uses-permission android:name="android.permission.INTERNET" />
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-```
-**Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
-
-
-#####2.2、Configure other information:
+#####1.2、Configure other information:
 if you integrated Mopub, please declare the following activities:
 
 ```xml
@@ -84,18 +69,16 @@ Add this tag to your <application> to use Google Play Services:
  <meta-data android:name="com.google.android.gms.version"
         android:value="@integer/google_play_services_version" />
 ```
-#####2.3、Important Notes
+#####1.3、Important Notes
 * If you're compiling against APIs below 13, you should exclude screenSize from the manifest entries.
 * Make sure the com.mopub.mobileads.MraidVideoPlayerActivity is added to your manifest. Without it, video ads will not work correctly.
 
 ##Proguard Script
-Add the following script in your proguard script:
-#### 1.SDK Base Version :
+#### 1.3.1、Add the following script in your proguard script:
 ```gradle
  -keep class com.cmcm.adsdk.** { *;}
 ```
-#### 2.SDK Ext Version :
-#####2.1、NativeAd Proguard script 
+####1.3.2 if you integrated FaceBook,add NativeAd Proguard script 
 ```gradle
 -dontwarn com.cmcm.adsdk.**
 -dontwarn com.cleanmaster.**
@@ -104,7 +87,7 @@ Add the following script in your proguard script:
 -keep class  com.cmcm.adsdk.** { *;}
 -keep class  com.cleanmaster.** { *;}
 ```
-#####2.2、add Mopub Proguard script (if you integrated Mopub) 
+####1.3.3 if you integrated FaceBook,add NativeAd Proguard script 
 ```gradle
 -keep class  com.mopub.nativeads.*{*;}
 -keep class  com.mopub.common.**{*;}
@@ -132,7 +115,7 @@ Add the following script in your proguard script:
 }
 
 ```
-#####2.3、Admob Proguard script (if you integrated Admob) 
+####1.3.4 if you integrated FaceBook,add NativeAd Proguard script 
 ```gradle
  -keep class com.cmcm.adsdk.nativead.AdmobNativeLoader{
       <fields>;
@@ -164,8 +147,7 @@ Add the following script in your proguard script:
     public static final ** CREATOR;
 }
 ```
-
-#####2.4、Yahoo Proguard script (if you integrated Yahoo) 
+####1.3.5 if you integrated FaceBook,add NativeAd Proguard script 
 ```gradle
  -keep class com.cmcm.adsdk.nativead.FlurryNativeLoader{
     <fields>;

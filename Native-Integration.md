@@ -32,7 +32,7 @@ Be sure you have the following permissions:
 ```
 **Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
 
-***if you integrated PEGASI SDK Ext Version , Please declare the following activities:***
+***if you integrated Mopub or Admob ads , Please declare the following activities:***
 
 ```xml
 <!--for Mopub -->
@@ -54,16 +54,15 @@ Be sure you have the following permissions:
 ```
 **Important Note:** If compiling against API Level below 13, exclude screenSize from the manifest entries.
 ###1.Create NativeAdManager and set posid or INativeAdLoaderListener
-####1.1  SDK Base Version
 
 ```java
-		//setp1 : create nativeAdManagerMini
+		//setp1 : create nativeAdManager
         //The first parameter：Context
         //The second parameter: posid
-        nativeAdManagerMini = new NativeAdManagerMini(this, mAdPosid);
+        nativeAdManager = new NativeAdManager(this, mAdPosid);
 
         //setp2 : set callback listener(INativeAdLoaderListener)
-        nativeAdManagerMini.setNativeAdListener(new INativeAdLoaderListener() {
+        nativeAdManager.setNativeAdListener(new INativeAdLoaderListener() {
             @Override
             public void adLoaded() {
               //load success
@@ -80,43 +79,14 @@ Be sure you have the following permissions:
             }
         });
 ```
-####1.2  SDK Ext Version
 
-```java
-        //setp1 : create nativeAdManagerEx
-        //The first parameter：Context
-        //The second parameter: posid
-        nativeAdManagerEx = new NativeAdManagerEx(this, mAdPosid);
-
-        //setp2 : set callback listener(INativeAdLoaderListener)
-        nativeAdManagerEx.setNativeAdListener(new INativeAdLoaderListener() {
-            @Override
-            public void adLoaded() {
-                //ad load  success ,you can do other something here
-            }
-
-            @Override
-            public void adFailedToLoad(int i) {
-                //load failed
-            }
-
-            @Override
-            public void adClicked(INativeAd iNativeAd) {
-               //ad clicked
-            }
-        });
-```
 ###2.Load Native Ad
-####2.1  SDK Base Version
+
 ```java
-  nativeAdManagerMini.loadAd();
+  nativeAdManager.loadAd();
 ```
-####2.2  SDK Ext Version
-```java
-  nativeAdManagerEx.loadAd();
-```
+
 ###3.Custom a layout for display Native Ad 
-####3.1  SDK Base Version
 custom a layout for Native ad ,see ***native_ad_layout.xml*** from [CMAdSDK-base-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_base_world/CMAdSdkDemo) for a full example.
 
 ```xml
@@ -261,8 +231,6 @@ _**Note:**_ you have to bind(registerView) the ad with the mAdView,this step is 
  // unregister view for ad
  mNativeAd.unregisterView();
 ```
-####3.2  SDK Ext Version
-The layout for Native Ad as same with SDK Base Version , you can see ***native_ad_layout.xml*** from [CMAdSDK-Ext-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_ext_world/CMAdSdkDemo) for a full example.
 ***Importance Note:*** If integrated the Admob ,you will provide two other layout for  the Admob Ads .you can see ***admob_native_ad_layout_install.xml*** and ***admob_native_ad_layout_context.xml*** from [CMAdSDK-Ext-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_ext_world/CMAdSdkDemo) for a full example.
 For example :
 ***admob_native_ad_layout_install.xml***
