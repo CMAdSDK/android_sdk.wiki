@@ -7,14 +7,14 @@ Here are the basic integration steps:
 2.Add this adapter Confusion script and code on you project.
 
  
-##2、Add this adapter Confusion script and code on you project 
+##2.Add this adapter Confusion script and code on you project 
 	
-####1、get adapter from others_mediation_pegasi_ads file
+####1.get adapter from others_mediation_pegasi_ads file
 If you want to integrate  Banner Ad , Please set CMCustomAdProvide.java and CMAdCustomEventBanner.java on the specified path;
 
   **Notice:if you use mopub sdk mediation pegasi,you must create the package(com.mopub.nativeads) on you project,and put the adapter on this package.**
 
-####2、add confusion script on you project
+####2.add confusion script on you project
 
 -keep class 包名 . CMAdCustomEventBanner{*;}
 or

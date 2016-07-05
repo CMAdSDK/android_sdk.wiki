@@ -3,7 +3,7 @@ Native ads let you easily monetize your app in a way that’s consistent with it
 # Prerequisites
 Before integrating native ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
 
-if you mediation others ads (facebook、yahoo、mopub、admob)，you’ll need to go through the steps in our[Pegasi mediation others ads](https://github.com/CMAdSDK/android_sdk/wiki/Pegasi mediation others ads)
+if you mediation others ads (facebook、yahoo、mopub、admob)，you’ll need to go through the steps in our[Pegasi SDK Mediation Other Advertising Sources SDK](https://github.com/CMAdSDK/android_sdk/wiki/Pegasi SDK Mediation Other Advertising Sources SDK)
 
 #Sample code And obtain Native Ads Steps
 

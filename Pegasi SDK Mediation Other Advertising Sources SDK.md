@@ -11,8 +11,8 @@ Here are the basic integration steps:
 
 3.add access code in you project.
 
-##2、Add adapter and jar or aar to you project.
-#### 2、1、Add Dependency jar or aar;
+##2.Add adapter and jar or aar to you project.
+#### 2.1、Add Dependency jar or aar;
 ```gradle
 
 if you access facebook you should add this line in build gradle:
@@ -216,7 +216,7 @@ if you integrated Yahoo,add NativeAd Proguard script
 ```
 
 
-##3、add access code in you project when pegasi sdk init.
+##3.add access code in you project when pegasi sdk init.
 
 If you need mopub ads you shuold add this code after pegasi sdk init:
 
