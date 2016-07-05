@@ -17,16 +17,16 @@ Here are the basic integration steps:
 
 if you access facebook ads you must import facebooks jar and add the below lines:
 
-compile files('libs/xxxx.jar') or compile fileTree(dir: 'libs', include: ['*.jar'])
+compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
 
 if you access Yahoo ads you must import yahoo jar and add the below lines:
 
- compile files('libs/xxxx.jar') or compile fileTree(dir: 'libs', include: ['*.jar'])
+ compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
 if you access mopub ads you must import mopub jar and add the below lines:
 
-compile files('libs/xxxx.jar') or compile fileTree(dir: 'libs', include: ['*.jar'])
+compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
 if you access admob ads you must import admob aar and add the below lines:
 
