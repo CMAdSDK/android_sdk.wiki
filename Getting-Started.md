@@ -66,11 +66,11 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 
 ##6、Pegasi mediation others Ads
  
-   pegasi ad mediation ohters ads you can reference([Pegasi mediation others ads](https://github.com/CMAdSDK/android_sdk/wiki/Pegasi mediation others ads)) 
+   pegasi asdk mediation ohters ads you can reference([Pegasi mediation others ads](https://github.com/CMAdSDK/android_sdk/wiki/Pegasi mediation others ads)) 
 
 ##7、Others mediation pegasi Ads
   
-  others ad mediation pegasi ads you can reference ([Other mediation pegias ads]()) 
+  others sdk mediation pegasi ads you can reference ([Other mediation pegias ads]()) 
 
 ##8、Displaying Ads
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on [the Native Ad](https://github.com/CMAdSDK/android_sdk/wiki/Native-Integration) , [the Banner Ad](https://github.com/CMAdSDK/android_sdk/wiki/Banner-Integration) or [Interstitial Ad](https://github.com/CMAdSDK/android_sdk/wiki/Interstitial-Integration) pages.
