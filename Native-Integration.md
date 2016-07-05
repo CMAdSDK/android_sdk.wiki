@@ -2,11 +2,14 @@
 Native ads let you easily monetize your app in a way that’s consistent with its existing design. 
 # Prerequisites
 Before integrating native ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
+
+if you mediation others ads (facebook、yahoo、mopub、admob)，you’ll need to go through the steps in our[Pegasi mediation others ads](https://github.com/CMAdSDK/android_sdk/wiki/Pegasi mediation others ads)
+
 #Sample code And obtain Native Ads Steps
 
 **obtain sample code:**
 
-For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+For a complete example, check out [the pegasi-sample](https://github.com/CMAdSDK/android_sdk).
 
 **obtain Native Ads Steps:**
 
@@ -169,7 +172,7 @@ Init native ad data for layout,see ***OrionNativeAdview.java*** from [CMAdSDK-ba
 			//Access Triple Image ads filling style
 			if(ad.getAdTypeName().equals(Const.KEY_CM) && ((Ad)ad.getAdObject()).getAppShowType() == Ad.SHOW_TYPE_NEWS_THREE_PIC){
                 mNativeAdView = View.inflate(mContext,R.layout.native_ad_three_pics,this);
-				//obtain picture uri
+				//获取三图的广告图片uri
                 List<String> pics = ad.getExtPics();
                 ImageView img1 = (ImageView)mNativeAdView.findViewById(R.id.iv_pic1);
                 ImageView img2 =(ImageView)mNativeAdView.findViewById(R.id.iv_pic2);

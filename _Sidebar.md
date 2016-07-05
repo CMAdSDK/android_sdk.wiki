@@ -7,6 +7,7 @@
   - [[Integrating Native Ads|Native Integration]]
   - [[Integrating Banner Ads|Banner Integration]]
   - [[Integrating Interstitial Ads|Interstitial Integration]]
+  - [[Pegasi mediation others ads|Pegasi mediation others ads]]
 
 ### PEGASI SDK API
 
