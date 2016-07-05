@@ -9,7 +9,7 @@ if you mediation others ads (facebook、yahoo、mopub、admob)，you’ll need t
 
 **obtain sample code:**
 
-For a complete example, check out [the pegasi-sample](https://github.com/CMAdSDK/android_sdk).
+For a complete example, check out [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple).
 
 **obtain Native Ads Steps:**
 
@@ -90,7 +90,7 @@ Be sure you have the following permissions:
 ```
 
 ###3.Custom a layout for display Native Ad 
-custom a layout for Native ad ,see ***native_ad_layout.xml*** from [CMAdSDK-base-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_base_world/CMAdSdkDemo) for a full example.
+custom a layout for Native ad ,see ***native_ad_layout.xml*** from [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple) for a full example.
 
 ```xml
 <LinearLayout
@@ -154,7 +154,7 @@ custom a layout for Native ad ,see ***native_ad_layout.xml*** from [CMAdSDK-base
 
 </LinearLayout> 
 ```
-Init native ad data for layout,see ***OrionNativeAdview.java*** from [CMAdSDK-base-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_base_world/CMAdSdkDemo) for a full example.
+Init native ad data for layout,see ***OrionNativeAdview.java*** from [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple) for a full example.
 
 ```java
             //step1: Your Ad layout
@@ -234,7 +234,7 @@ _**Note:**_ you have to bind(registerView) the ad with the mAdView,this step is 
  // unregister view for ad
  mNativeAd.unregisterView();
 ```
-***Importance Note:*** If integrated the Admob ,you will provide two other layout for  the Admob Ads .you can see ***admob_native_ad_layout_install.xml*** and ***admob_native_ad_layout_context.xml*** from [CMAdSDK-Ext-sample](https://github.com/CMAdSDK/android_sdk/tree/master/juhe_V3.4_ext_world/CMAdSdkDemo) for a full example.
+***Importance Note:*** If integrated the Admob ,you will provide two other layout for  the Admob Ads .you can see ***admob_native_ad_layout_install.xml*** and ***admob_native_ad_layout_context.xml*** from [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple) for a full example.
 For example :
 ***admob_native_ad_layout_install.xml***
 

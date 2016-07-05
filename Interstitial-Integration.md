@@ -6,7 +6,7 @@ Before integrating banner ads in your app, you’ll need to go through the steps
 
 **obtain sample code:**
 
-For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+For a complete example, check out [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple).
 
 **obtain Interstitial Ads Steps:**
 
@@ -111,5 +111,5 @@ Be sure you have the following permissions:
 		}
 ```
 
-See InterstitalAdSampleActivity.java from CMAdSDK-sample for a full example.
+See InterstitalAdSampleActivity.java from [the pegasi-sample](https://github.com/CMAdSDK/android_sdk/tree/master/pegasi_simple) for a full example.
 
