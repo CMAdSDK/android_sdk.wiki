@@ -9,14 +9,18 @@
   - [[Integrating Native Ads|Native Integration]]
   - [[Integrating Banner Ads|Banner Integration]]
   - [[Integrating Interstitial Ads|Interstitial Integration]]
-  - [[Pegasi mediation others ads|Pegasi mediation others ads]]
-  - [[Others Sdk mediation pegasi ads|Others-mediation-pegasi-ads]]
-
+ 
 ### PEGASI SDK API
 
   - [[Native Ads API|Native Ads API]]
   - [[Banner Ads API |Banner Ads API]]
   - [[Interstitial Ads API|Interstitial Ads API]]
+
+### MEDIATION
+
+   - [[Pegasi mediation others ads|Pegasi mediation others ads]]
+   - [[Others Sdk mediation pegasi ads|Others-mediation-pegasi-ads]]
+
 
 ### PEGASI SDK Error Code
 
