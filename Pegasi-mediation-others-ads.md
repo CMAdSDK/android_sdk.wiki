@@ -15,7 +15,7 @@ Here are the basic integration steps:
 #### 2、1、Add Dependency jar or aar;
 ```gradle
 
-if you access facebook ads you must import facebooks jar and add the below lines:
+if you access facebook you should add this line in build gradle:
 
 compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
