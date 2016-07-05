@@ -18,8 +18,8 @@
 
 ### MEDIATION
 
-   - [[Pegasi SDK Mediation Other Advertising Sources SDK|Pegasi SDK Mediation Other Advertising Sources SDK]]
-   - [[Other Advertising Sources SDK Mediation Pegasi SDK|Other Advertising Sources SDK Mediation Pegasi SDK]]
+   - [[Pegasi SDK Mediation Other Advertising Sources SDK|Pegasi-SDK-Mediation-Other-Advertising-Sources-SDK]]
+   - [[Other Advertising Sources SDK Mediation Pegasi SDK|Other-Advertising-Sources-SDK-Mediation-Pegasi-SDK]]
 
 ### PEGASI SDK Error Code
 
