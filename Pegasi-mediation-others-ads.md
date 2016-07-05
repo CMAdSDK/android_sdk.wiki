@@ -19,16 +19,15 @@ if you access facebook you should add this line in build gradle:
 
 compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
-
-if you access Yahoo ads you must import yahoo jar and add the below lines:
+if you access yahoo you should add this line in build gradle:
 
  compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
-if you access mopub ads you must import mopub jar and add the below lines:
+if you access mopub you should add this line in build gradle:
 
 compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
-if you access admob ads you must import admob aar and add the below lines:
+if you access admob you should add this line in build gradle:
 
 repositories {
 flatDir {
