@@ -1,5 +1,6 @@
 ## [Download SDK](https://github.com/CMAdSDK/android_sdk.git)
-
+   
+### Note: For admob ads, pegasi sdk only supports the Advanced acount type of Admob for now, if publisher accessing Admob ads please to confirm your account type.
 
 ### Hello PEGASI SDK
   - [[Getting Started|Getting Started]]
