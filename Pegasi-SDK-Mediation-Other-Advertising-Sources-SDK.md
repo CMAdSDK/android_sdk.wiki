@@ -19,6 +19,8 @@ if you access facebook you should add this line in build gradle:
 
 compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
 
+   **Notice:if facebook sdk version is 4.10.1 or more than 4.10.1,you must add compile 'com.android.support:recyclerview-v7:21.0.3'**;
+
 if you access yahoo you should add this line in build gradle:
 
  compile files('libs/xxxx.jar') or compile fileTree(dir:'libs', include:['*.jar'])
@@ -35,6 +37,8 @@ flatDir {
     }
 }
 compile(name: 'xxxx', ext: 'aar')
+
+ **Notice:if admob sdk version is 9.0.0 or more than 9.0.0 ,you can only add compile 'com.google.firebase:firebase-ads:xxxx' and not add aar into libs file**;
 
 ```
 ####2.2、Add adapter to you project;
