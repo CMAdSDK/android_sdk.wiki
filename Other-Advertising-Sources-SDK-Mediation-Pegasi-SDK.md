@@ -1,5 +1,12 @@
 This document details the process of Others sdk mediation pegasi sdk.
 
+Ready to work：
+    	
+Admob sdk mediation pegasi sdk :  ([Read Me](https://github.com/CMAdSDK/android_sdk/blob/master/Other_Advertising_Sources_SDK_Mediation_Pegasi_SDK/Admob/Admob%20mediation%20pegasi.pdf)) 
+
+Mopub sdk mediation pegasi sdk : ([Read Me](https://github.com/CMAdSDK/android_sdk/blob/master/Other_Advertising_Sources_SDK_Mediation_Pegasi_SDK/Mopub/Mopub%20mediation%20pegasi.pdf)) 
+
+ 
 Here are the basic integration steps:
 
 1.Obtain the pegasi and init pegasi sdk ([Download PEGASI SDK AND　INIT PEGASI SDK](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started)) 
@@ -25,6 +32,7 @@ or
 -keep class com.mopub.nativeads.CMAdCustomEventBanner{*;}
 or
 -keep class com.mopub.nativeads.CMAdCustomEventInterstitial{*;}
+
 
 
 
