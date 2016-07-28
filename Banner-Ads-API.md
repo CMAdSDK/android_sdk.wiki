@@ -5,7 +5,7 @@ The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version.
 
 	Methodology | Method Introduction
 	------- | -------
-	setPosid(String posid) | Set ad position id
+	setPosid(String adUnitId) | Set adUnitId 
 	setAdSize(CMBannerSize size) |Set banner size
 	setAdListener(CMBannerAdListener listener) | Set banner callback interface
 	loadAd() | downloading ad

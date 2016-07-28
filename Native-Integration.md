@@ -62,7 +62,7 @@ Be sure you have the following permissions:
 		//setp1 : create nativeAdManager
         //The first parameter：Context
         //The second parameter: posid
-        nativeAdManager = new NativeAdManager(this, mAdPosid);
+        nativeAdManager = new NativeAdManager(this, mAdUnitId);
 
         //setp2 : set callback listener(INativeAdLoaderListener)
         nativeAdManager.setNativeAdListener(new INativeAdLoaderListener() {

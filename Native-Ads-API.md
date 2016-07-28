@@ -5,7 +5,7 @@ The APIs for SDK  Version :
 
 	Methodology | Method Introduction
 	------- | -------
-	NativeAdManager(Context context, String posid) | NativaAdManager construct function
+	NativeAdManager(Context context, String adUnitId) | NativaAdManager construct function
 	setNativeAdListener(INativeAdLoaderListener listener)| set callback interface
 	loadAd( )| concurrent load ads
 	preloadAd( )| sequence load ads

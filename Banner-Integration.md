@@ -65,11 +65,11 @@ res/layout/native_ad_layout.xml
      ...
         />
 ```
-###2.Create CMNativeBannerView and set the size of banner or posId of banner
+###2.Create CMNativeBannerView and set the size of banner or adUnitId of banner
 ```java
 CMNativeBannerView bannerView = new CMNativeBannerView(Context);
 bannerView.setAdSize(CMBannerAdSize);
-bannerView.setPosid(mAdPosid);
+bannerView.setPosid(mADUnitId);
 ```
 **Note:** bannerSize,only support *CMBannerAdSize.BANNER_300_250* or *CMBannerAdSize.BANNER_320_50*
 
