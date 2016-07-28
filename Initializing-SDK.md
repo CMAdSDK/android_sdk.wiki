@@ -14,7 +14,7 @@ public class MyApplication extends Application {
         //The first parameter：Context
         //The second parameter: AppId(the identifier of the app，the first four numbers of ADUnitId)
         //The third parameter：product channel id（can be null）
-        CMAdManager.applicationInit(Context, Your Mid, "");
+        CMAdManager.applicationInit(Context, Your AppId, "");
 
         //if you want to print debug log ,set it
         //CMAdManager.enableLog();
